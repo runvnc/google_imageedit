@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+setup.py
+src/google_imageedit/__init__.py
+src/google_imageedit/core.py
+src/google_imageedit/mod.py
+src/google_imageedit/utils.py
+src/google_imageedit.egg-info/PKG-INFO
+src/google_imageedit.egg-info/SOURCES.txt
+src/google_imageedit.egg-info/dependency_links.txt
+src/google_imageedit.egg-info/requires.txt
+src/google_imageedit.egg-info/top_level.txt

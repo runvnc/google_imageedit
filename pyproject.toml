@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "google_imageedit"
+version = "1.0.0"
+authors = [
+  { name = "MindRoot" },
+]
+description = "Image generation and editing using Google's Gemini 2.5 Flash Image model"
+requires-python = ">=3.8"
+dependencies = [
+    "google-genai",
+    "Pillow",
+    "nanoid",
+]
+dynamic = ["readme"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+google_imageedit = []

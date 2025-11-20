@@ -1,0 +1,7 @@
+{
+  "name": "google_imageedit",
+  "version": "1.0.0",
+  "description": "Image generation and editing using Google's Gemini 2.5 Flash Image model",
+  "services": ["generate_image", "edit_image"],
+  "commands": ["image", "edit_image"]
+}
