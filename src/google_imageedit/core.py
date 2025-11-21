@@ -129,11 +129,11 @@ async def generate_or_edit_image(
     ]
 
     generate_content_config = types.GenerateContentConfig(
-        temperature=1.0,
-        response_modalities=["IMAGE", "TEXT"],
-        system_instruction=[
-            types.Part.from_text(text="You are an advanced image generation and editing AI model." )
-        ]
+        #temperature=1.0,
+        response_modalities=["IMAGE", "TEXT"]
+        #system_instruction=[
+        #    types.Part.from_text(text="You are an advanced image generation and editing AI model." )
+        #]
     )
 
     os.makedirs(output_dir, exist_ok=True)
